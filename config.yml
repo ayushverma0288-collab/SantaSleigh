@@ -1,0 +1,54 @@
+# ---------- SantaSleigh config ----------
+
+# Jin worlds me Santa aayega (folder names)
+worlds:
+  - world
+
+# Raat ka time (Minecraft ticks). Santa isi range me rahega, 23000 pe subah = despawn
+night-start: 13000
+night-end: 23000
+
+# Ek player ko dobara gift milne me kitne minute lagenge (real time)
+gift-interval-minutes: 60
+
+# Ek visit me kitne alag items milenge
+gift-items-min: 1
+gift-items-max: 3
+
+# Gift list: MATERIAL;min;max;weight   (weight jitna zyada, chance utna zyada)
+gifts:
+  - "DIAMOND;1;3;4"
+  - "EMERALD;3;8;8"
+  - "GOLD_INGOT;4;10;10"
+  - "IRON_INGOT;6;16;12"
+  - "GOLDEN_APPLE;1;2;5"
+  - "ENCHANTED_GOLDEN_APPLE;1;1;1"
+  - "COOKIE;8;16;12"
+  - "CAKE;1;1;6"
+  - "COOKED_BEEF;8;16;12"
+  - "FIREWORK_ROCKET;8;16;8"
+  - "EXPERIENCE_BOTTLE;4;12;8"
+  - "NETHERITE_SCRAP;1;1;1"
+
+# ---------- Flight ----------
+cruise-speed: 0.6        # blocks per tick (0.6 = 12 blocks/sec)
+turn-rate: 3.5           # degrees per tick
+altitude: 35             # zameen/paani se kitna upar udna hai
+wander-radius: 100       # player ke aas-paas kitni door tak ghume (chunks loaded rakhne ke liye 100 se zyada mat karo)
+gift-radius: 18          # itne paas aane pe gift dega
+hover-height: 14         # gift dete waqt player ke upar kitni height pe
+
+# ---------- Music ----------
+music-radius: 90         # itni doori se music shuru hoga
+music-max-volume: 1.0
+music-fade-step: 0.012   # chhota = zyada slow fade in/out
+
+# ---------- Santa ka look ----------
+# Santa ke face ke liye skin texture URL (textures.minecraft.net wala link). Khali = default head.
+# (Server pe koi name lookup nahi hota, isliye lag ka koi chance nahi)
+santa-skin-url: ""
+
+# ---------- Messages (MiniMessage format) ----------
+title-main: "<red>Ho Ho Ho!</red>"
+title-sub: "<green>Santa ne aapke liye gifts diye!</green>"
+message-gift: "<gold>🎅 Santa:</gold> <white>Merry Christmas! Aapko mile:</white> <green>{items}</green>"

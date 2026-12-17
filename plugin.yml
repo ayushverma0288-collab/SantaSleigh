@@ -1,0 +1,13 @@
+name: SantaSleigh
+main: dev.santasleigh.SantaSleighPlugin
+version: '${project.version}'
+api-version: '1.21'
+description: Santa flies in the night sky on his sleigh and gives gifts to players.
+commands:
+  santa:
+    description: Santa admin command
+    usage: /santa <spawn|despawn|reload|resetcooldown>
+    permission: santasleigh.admin
+permissions:
+  santasleigh.admin:
+    default: op
